@@ -10,6 +10,14 @@ handling development, design review, QA, and promotion alongside me.
 
 > 이 저장소는 출시한 앱들을 소개하는 쇼케이스입니다. 소스 코드는 비공개로 관리합니다.
 
+## Links
+
+- **Blog / Homepage**: [wizcody.co.kr](https://wizcody.co.kr)
+- **Instagram**: [@wizcody.apps](https://www.instagram.com/wizcody.apps/)
+- **Threads**: [@wizcody.apps](https://www.threads.com/@wizcody.apps)
+- **X**: [@wizcodyapps](https://x.com/wizcodyapps)
+- **GitHub**: [proster12](https://github.com/proster12)
+
 ## Released Apps (Apps in Toss)
 
 | App | Description |
